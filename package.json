@@ -1,0 +1,24 @@
+{
+  "name": "love",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "prestart": "node -e \"if (!require('node:fs').existsSync('.next/BUILD_ID')) process.exit(1)\" || npm run build",
+    "start": "next start -H 127.0.0.1 -p 3176"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/vazirmatn": "^5.3.1",
+    "@fontsource/caveat": "^5.3.1",
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

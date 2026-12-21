@@ -4,3 +4,4 @@ out/
 *.zip
 .vercel/
 .env*
+!.env.example

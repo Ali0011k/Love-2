@@ -425,3 +425,103 @@ nav button:hover {
     display: none;
   }
 }
+.openBox,
+.toBot,
+.again {
+  margin: 12px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+}
+.openBox,
+.toBot {
+  padding: 13px 22px;
+  background: #d62d60;
+  color: white;
+  border-radius: 32px;
+  box-shadow: 0 6px 18px #bf285833;
+  text-decoration: none;
+  width: fit-content;
+}
+.openBox svg {
+  animation: pulse 2s infinite;
+}
+.again {
+  font-size: 14px;
+  color: #963453;
+}
+.again svg {
+  width: 16px;
+}
+dialog {
+  background: #fff7f6;
+  color: #633644;
+  border: 2px solid white;
+  width: min(460px, 94vw);
+  padding: 24px 18px;
+  border-radius: 28px;
+  box-shadow: 0 25px 80px #83274744;
+  text-align: center;
+  max-height: 90svh;
+}
+dialog[open],
+.note {
+  animation: appear 0.38s both;
+}
+dialog::backdrop {
+  background: #62283e55;
+  backdrop-filter: blur(7px);
+}
+dialog h2 {
+  color: #bc2856;
+  font-size: 22px;
+  margin: 6px auto;
+}
+dialog p {
+  font-size: 16px;
+  margin: 12px auto 18px;
+}
+.closeBox {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  width: 40px;
+  height: 40px;
+}
+.envelopes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.envelopes button {
+  background: linear-gradient(150deg, #fff, #ffdee6);
+  border: 1px solid #ffc8d4;
+  border-radius: 16px;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 2px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.envelopes button:hover {
+  translate: 0 -4px;
+  border-color: #ec779d;
+}
+dialog span {
+  display: inline-block;
+  font-size: 30px;
+  animation: tilt 3s infinite;
+}
+.toBot {
+  margin: 22px auto 0;
+}
+.note {
+  padding: 20px 10px 0;
+}
+.note button {
+  font-size: 14px;
+  background: white;
+  color: #ae214c;
+}

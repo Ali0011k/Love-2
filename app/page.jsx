@@ -11,6 +11,7 @@ import {
   RotateCcw,
 } from "lucide-react";
 import Bunny from "./Bunny";
+import Postbox from "./Postbox";
 
 const pages = [
   [
@@ -176,7 +177,11 @@ export default function Home() {
                 </h1>
                 <p>{body}</p>
                 {index === 4 && <strong>علیِ تو ♡</strong>}
-                <button className="cta" onClick={() => move(index + 1)}>
+                {index === 4 && <Postbox />}
+                <button
+                  className={index === 4 ? "again" : "cta"}
+                  onClick={() => move(index + 1)}
+                >
                   {index === 0 ? (
                     <Mail />
                   ) : index === 4 ? (

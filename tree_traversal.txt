@@ -1,0 +1,3 @@
+preorder : A B D F I M P Q S J C E G K N O R H L 
+inorder  : D I P M Q S F J B A C G N K R O E H L 
+postorder: P S Q M I J F D B N R O K G L H E C A 

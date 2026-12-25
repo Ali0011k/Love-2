@@ -36,27 +36,29 @@ export default function Bunny() {
         <circle cx="153" cy="406" r="41" />
         <path d="M170 429Q145 338 226 277L338 273Q420 346 390 433Q369 476 265 465Q192 466 170 429Z" />
         <g className="head">
-          <g className="ear">
-            <path d="M170 193C29 51 171 -43 231 148" />
+          <g className="ear left">
+            <path d="M170 193C-42 109 88 -19 231 148" />
             <path
-              d="M182 165C110 72 170 38 209 151"
+              d="M178 163C54 97 124 55 209 151"
               fill="#ffb5bb"
               stroke="none"
             />
           </g>
-          <path d="M266 147C259 -36 404 -19 334 163" />
-          <path
-            d="M286 140C288 24 359 26 315 146"
-            stroke="none"
-            fill="#ffb5bb"
-          />
+          <g className="ear right">
+            <path d="M266 147C313 -35 464 26 334 163" />
+            <path
+              d="M286 140C328 29 403 58 315 146"
+              stroke="none"
+              fill="#ffb5bb"
+            />
+          </g>
           <path d="M131 210C155 98 354 90 409 199C476 310 380 354 264 352C132 357 72 292 131 210Z" />
           <g stroke="none">
             {[181, 382].map((x) => (
               <g key={x}>
-                <ellipse cx={x} cy="276" rx="49" ry="31" fill="url(#blush)" />
+                <ellipse cx={x} cy="281" rx="53" ry="34" fill="url(#blush)" />
                 <path
-                  d={"M" + (x - 10) + " 273l-3 7m15 -7l-3 7m15 -7l-3 7"}
+                  d={"M" + (x - 10) + " 279l-3 7m15 -7l-3 7m15 -7l-3 7"}
                   stroke="#fd8993"
                   strokeWidth="3"
                 />
@@ -64,44 +66,47 @@ export default function Bunny() {
             ))}
             {[213, 349].map((x) => (
               <g className="eye" key={x}>
-                <ellipse cx={x} cy="245" rx="13" ry="17" fill="#492d32" />
-                <circle cx={x - 4} cy="239" r="4" fill="white" />
+                <path
+                  d={`M${x - 19} 252q18 19 38 0`}
+                  fill="none"
+                  stroke="#493448"
+                  strokeWidth="7"
+                />
+                <path
+                  d={`M${x - 14} 231q12 -1 23 -10`}
+                  transform={x === 349 ? "translate(698 0) scale(-1 1)" : undefined}
+                  fill="none"
+                  stroke="#795767"
+                  strokeWidth="4"
+                />
               </g>
             ))}
           </g>
           <path
-            d="M275 259Q281 256 287 259L281 264Z"
+            d="M275 269Q281 266 287 269L281 274Z"
             fill="#663d42"
             strokeWidth="4"
           />
           <path
-            d="M264 270Q271 282 281 268Q289 282 299 270"
+            d="M269 289Q281 276 293 289"
             fill="none"
             strokeWidth="4.5"
           />
-          <g
-            fill="#ff8ba6"
-            strokeWidth="5"
-            transform="translate(165 158) rotate(-29)"
-          >
-            <path d="M0 0Q-61 -65 -56 -6Q-61 46 0 8Q55 50 53 -4Q60 -57 0 0Z" />
-            <path d="M-25 -5L22 1" stroke="#c85673" />
-            <rect x="-13" y="-14" width="27" height="28" rx="10" />
+        </g>
+        <g className="flower">
+          <path d="M270 443Q303 363 400 336" stroke="#527c64" strokeWidth="10" fill="none" />
+          <path d="M294 387Q252 383 241 342Q289 341 294 387Z" fill="#91bc89" stroke="#57785e" />
+          <path d="M286 410Q312 357 358 379Q328 420 286 410Z" fill="#75a780" stroke="#57785e" />
+          <g transform="translate(400 336) rotate(48)" stroke="#a34865" strokeWidth="5">
+            <path d="M0 5Q-55 -41 0 -95Q55 -41 0 5Z" fill="#ff9aa8" />
+            <path d="M0 5Q-54 -1 -48 -75Q-9 -63 0 5Z" fill="#ffb6bc" />
+            <path d="M0 5Q-9 -57 48 -77Q57 -1 0 5Z" fill="url(#red)" />
+            <path d="M32 -52Q23 -45 18 -34" fill="none" stroke="#ffccd1" />
           </g>
         </g>
-        <g className="hug">
-          <path
-            d="M281 454C258 444 169 392 181 337C190 293 249 290 281 328C322 280 386 307 382 354Q378 403 281 454Z"
-            fill="url(#red)"
-            stroke="#933749"
-          />
-          <path
-            d="M203 342Q209 323 230 322"
-            fill="none"
-            stroke="#ffd5da"
-            strokeWidth="10"
-          />
-          <path d="M178 347C208 327 252 369 227 390Q210 405 177 389M384 347C354 327 310 369 335 390Q352 405 385 389" />
+        <g className="paws">
+          <path d="M187 343C212 330 239 353 272 368C303 383 281 426 245 415Q206 404 186 389" />
+          <path d="M381 359C360 351 335 379 301 386C264 397 277 438 314 432Q357 423 382 403" />
         </g>
         {[0, 1].map((i) => (
           <g key={i} transform={i ? "translate(561 0) scale(-1 1)" : ""}>
